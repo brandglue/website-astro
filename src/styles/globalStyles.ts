@@ -33,6 +33,13 @@ export const globalCSS = `
     box-sizing: border-box;
   }
 
+  /* Markdown images carry width/height attributes (from Astro's image pipeline);
+     max-width: 100% shrinks the width but leaves the height attribute in force,
+     stretching the image vertically. Let the height follow the aspect ratio. */
+  img {
+    height: auto;
+  }
+
   body {
     background: ${theme.colors.white};
     color: ${theme.colors.gray06};
