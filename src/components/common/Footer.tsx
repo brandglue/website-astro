@@ -26,7 +26,7 @@ export const Footer: FC = () => (
             <SocialIcon>
               <Anchor
                 hasArrow={false}
-                href="https://www.linkedin.com/company/brandglue-com"
+                href="https://www.linkedin.com/company/brandglue"
                 variant="invisible"
               >
                 <Linkedin />
