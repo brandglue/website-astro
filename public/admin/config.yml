@@ -69,39 +69,6 @@ collections:
         field: date
         pattern: '\d{4}'
 
-  - name: case-studies
-    label: Case Studies
-    label_singular: Case Study
-    folder: src/content/case-studies
-    path: '{{title}}/index'
-    slug: '{{slug}}'
-    preview_path: case-studies/{{fields.slug}}/
-    media_folder: ''
-    public_folder: ''
-    extension: mdx
-    format: frontmatter
-    create: true
-    identifier_field: client
-    fields:
-      - { name: type, label: Type, widget: hidden, default: 'case-study' }
-      - { name: client, label: Client, widget: string }
-      - { name: title, label: Title, widget: string }
-      - { name: description, label: Description, widget: string }
-      - {
-          name: slug,
-          label: Slug,
-          widget: string,
-          hint: 'The final part of the page url. Must be unique from all other case studies. Example: put "my-client" as the Slug if you want the final url to be https://brandglue.com/case-studies/my-client',
-        }
-      - { name: logo, label: Client Logo, widget: image }
-      - {
-          name: attachment,
-          label: Download,
-          widget: file,
-          hint: 'The file should be a PDF.',
-        }
-      - { name: body, label: Body, widget: markdown }
-
   - name: jobs
     label: Jobs
     label_singular: Job

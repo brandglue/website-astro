@@ -15,22 +15,6 @@ const blog = defineCollection({
     }),
 });
 
-const caseStudies = defineCollection({
-  loader: glob({ pattern: '**/*.mdx', base: './src/content/case-studies' }),
-  schema: ({ image }) =>
-    z.object({
-      type: z.literal('case-study'),
-      client: z.string(),
-      title: z.string(),
-      description: z.string().optional(),
-      slug: z.string(),
-      logo: image().optional(),
-      // Either "attachment" or "attachments" used across different case studies
-      attachment: z.string().optional(),
-      attachments: z.string().optional(),
-    }),
-});
-
 const clients = defineCollection({
   loader: glob({ pattern: '**/*.mdx', base: './src/content/clients' }),
   schema: ({ image }) =>
@@ -83,7 +67,6 @@ const services = defineCollection({
 
 export const collections = {
   blog,
-  'case-studies': caseStudies,
   clients,
   team,
   jobs,

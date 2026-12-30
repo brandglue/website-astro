@@ -38,22 +38,6 @@
         }),
       );
 
-      CMS.registerPreviewTemplate(
-        'case-studies',
-        createClass({
-          render() {
-            const { entry, getAsset, widgetFor } = this.props;
-            return h(
-              'article',
-              {},
-              h('h5', {}, entry.getIn(['data', 'client'])),
-              h('h1', {}, entry.getIn(['data', 'title'])),
-              image(entry, getAsset, 'logo', { maxWidth: '200px', marginBottom: '1.5em' }),
-              widgetFor('body'),
-            );
-          },
-        }),
-      );
     </script>
   </body>
 </html>
